@@ -63,7 +63,8 @@ const handleClearText=()=>{
       <button className="btn btn-primary mx-2" onClick={handleUpCase}>Conver to UpperCase</button>
        <button className="btn btn-primary mx-2" onClick={handloCase}>Conver to LowerCase</button>
       <button className="btn btn-primary mx-2" onClick={handleCopy}> Copy</button>
-      <button className="btn btn-primary mx-2" onClick={handleSpaces}> Remove spaces</button>
+      <button className="btn btn-pri
+      mary mx-2" onClick={handleSpaces}> Remove spaces</button>
       <button className="btn btn-primary mx-2" onClick={handleClearText}>Clear Text</button>
 
     </div>
